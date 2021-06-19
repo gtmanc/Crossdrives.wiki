@@ -5,12 +5,12 @@ https://app.diagrams.net/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1
 ## TO-DO list:
 ### Plan to do
 1. Account manager using database
-2. Sign-in Microsoft one drive
-3. Core function: cross drive file system
+1. Sign-in Microsoft one drive
+1. Core function: cross drive file system
+1. account is signed in/out outside this application
 ### Short term: I like to achieve but I have limited time
 1. Change master account
 1. Unit test
-
 ### Long term: I may have no knowledge to achieve
 1. Multi language
 1. Fit to different panel sizes
