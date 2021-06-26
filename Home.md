@@ -5,6 +5,7 @@
 1. Sign-in Microsoft one drive
 1. Core function: cross drive file system
 1. account is signed in/out outside this application
+1. Unit test
 ### Short term: I like to achieve but I have limited time
 1. Change master account
 1. Unit test
