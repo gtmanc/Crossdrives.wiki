@@ -5,6 +5,7 @@
 1. Sign-in Microsoft one drive
 1. Core function: cross drive file system
 1. Account is signed in/out or password is changed outside this application.
+1. Open file content. i.e. photo, music, video etc..
 1. Unit test
 ### Short term: I like to achieve but I have limited time
 1. Change master account
