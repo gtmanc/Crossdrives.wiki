@@ -1,7 +1,7 @@
 
 ## TO-DO list:
 ### Plan to do
-1. Account manager using database
+1. Account manager using database: done
 1. Sign-in Microsoft one drive
 1. Core function: cross drive file system
 1. Account is signed in/out or password is changed outside this application.
