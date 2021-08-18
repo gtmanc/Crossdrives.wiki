@@ -16,4 +16,4 @@
 1. Multi language
 ### Nice to have:
 1. Use text I'd instead of hard coded in layout
-1. Re-organize the colors and style.
+1. Re-organize the colors and style. e.g. Day or night mode
