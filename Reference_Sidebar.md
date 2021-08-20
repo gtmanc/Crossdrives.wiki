@@ -13,3 +13,6 @@ sample code in github: https://github.com/gsuitedevs/android-samples/tree/master
 
 ## Hash
 https://developers.google.com/android/guides/client-auth
+
+## Onedrive
+https://docs.microsoft.com/en-us/azure/active-directory/develop/tutorial-v2-android
