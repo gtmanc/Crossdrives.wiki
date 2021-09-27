@@ -15,7 +15,9 @@ sample code in github: https://github.com/gsuitedevs/android-samples/tree/master
 https://developers.google.com/android/guides/client-auth
 
 ## Onedrive
+### Basic
 * https://docs.microsoft.com/en-us/azure/active-directory/develop/tutorial-v2-android
 * https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-v2-android
 * https://stackoverflow.com/questions/51819810/microsoft-graph-api-profile-picture-update-in-java
-### https://github.com/microsoftgraph/android-java-snippets-rest-sample
+### advanced:
+* Graph REST API example code: https://github.com/microsoftgraph/android-java-snippets-rest-sample
