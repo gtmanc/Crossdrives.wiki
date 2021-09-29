@@ -13,8 +13,9 @@ sample code in github: https://github.com/gsuitedevs/android-samples/tree/master
 
 ## Hash
 https://developers.google.com/android/guides/client-auth
-* tips: the keytool execution can be found in the installation path. e.g. C:\Program Files\Java\jdk-11.0.12\bin. You have to switch to that folder and open a text windows to perform generation of key.
-
+* Tips
+1. the keytool execution can be found in the installation path. e.g. C:\Program Files\Java\jdk-11.0.12\bin. You have to switch to that folder and open a text windows to perform generation of key.
+1. Microsoft Azure app registration requires Base64 encoded SHA1 footprint. However, the java keytool doesn't generate it. You can use the conversion web site to convert your SHA1 footprint provided with java keytool to Base64 encoded format.
 ## Onedrive
 ### Basic
 * https://docs.microsoft.com/en-us/azure/active-directory/develop/tutorial-v2-android
