@@ -13,6 +13,7 @@ sample code in github: https://github.com/gsuitedevs/android-samples/tree/master
 
 ## Hash
 https://developers.google.com/android/guides/client-auth
+tips: the keytool execution can be found in the installation path. e.g. C:\Program Files\Java\jdk-11.0.12\bin. You have to switch to that folder and open a text windows to perform generation of key.
 
 ## Onedrive
 ### Basic
