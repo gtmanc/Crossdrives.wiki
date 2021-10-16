@@ -21,6 +21,7 @@ https://developers.google.com/android/guides/client-auth
 * https://docs.microsoft.com/en-us/azure/active-directory/develop/tutorial-v2-android
 * https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-v2-android
 * https://stackoverflow.com/questions/51819810/microsoft-graph-api-profile-picture-update-in-java
+* [Graph sdk](https://docs.microsoft.com/en-us/graph/sdks/create-client?tabs=Java). Hint: Use slide side menu to navigate to the other tutorials.
 * [Onedrive sample](https://docs.microsoft.com/en-us/onedrive/developer/sample-code?view=odsp-graph-online)
 ### advanced:
 * Graph REST API example code: https://github.com/microsoftgraph/android-java-snippets-rest-sample
