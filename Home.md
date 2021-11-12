@@ -3,7 +3,7 @@
 ### Plan to do
 1. Account manager using database: done
 1. Sign-in Microsoft one drive: almost done
-1. Core function: cross drive file system
+1. Core function: cross drive file system (CDFS): Ongoing
 1. Account is signed in/out or password is changed outside this application.
 1. Open file content. i.e. photo, music, video etc..
 1. First time use flow
