@@ -11,6 +11,7 @@ Google sign-in: https://developers.google.com/identity/sign-in/android/sign-in
 ## Google drive
 * [Google API document](https://developers.google.com/drive/api/v3/search-files)
 * sample code in github: https://github.com/gsuitedevs/android-samples/tree/master/drive/deprecation
+* [Task API](https://developers.google.com/android/guides/tasks)
 
 ## Hash
 https://developers.google.com/android/guides/client-auth
