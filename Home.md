@@ -10,7 +10,7 @@
 1. Offline mode
 ### Short term: I like to achieve but I have limited time
 1. Change master account (done)
-1. Unit test
+1. Unit test for CDFS.
 1. Fit to different panel sizes
 1. Show the profile for a merged cross-drives file
 ### Long term: I may have no knowledge to achieve
