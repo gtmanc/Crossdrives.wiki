@@ -2,11 +2,12 @@
 ## TO-DO list:
 ### Plan to do
 1. Account manager using database: done
-1. Sign-in Microsoft one drive: almost done
+1. Sign-in Microsoft one drive: done
 1. Core function: cross drives file system (CDFS): Ongoing
 1. Open file content for various file types. i.e. photo, music, video etc..
 1. First time use flow
 1. Unit test
+1. Offline mode
 ### Short term: I like to achieve but I have limited time
 1. Change master account (done)
 1. Unit test
