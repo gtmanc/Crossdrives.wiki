@@ -8,6 +8,7 @@
 1. First time use flow
 1. Unit test
 1. Offline mode
+1. Share file
 ### Short term: I like to achieve but I have limited time
 1. Change master account (done)
 1. Unit test for CDFS.
