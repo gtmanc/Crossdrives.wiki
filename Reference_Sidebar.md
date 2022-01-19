@@ -5,8 +5,10 @@ https://www.codebrainer.com/blog/13-designs-for-buttons-every-android-beginner-s
 ## Design pattern
 https://refactoring.guru/design-patterns/singleton/java/example#example-2
 
-## Google Sign-in for Android
+## Google play service
 Google sign-in: https://developers.google.com/identity/sign-in/android/sign-in
+## Google API client library
+https://developers.google.com/api-client-library/java
 
 ## Google drive
 * [Google Drive API document including quick start](https://developers.google.com/drive/api/v3/search-files)
