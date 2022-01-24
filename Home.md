@@ -4,7 +4,7 @@ The expectation of this application is to allow a user to easily manage the file
 ## TO-DO list:
 ### Features planned to achieved
 #### Construction
-1. Account manager using database: done
+> Account manager using database: done
 1. Sign-in Microsoft one drive: done
 1. Core function: cross drives file system (CDFS): Ongoing
 1. Open file content for various file types. i.e. photo, music, video etc..
