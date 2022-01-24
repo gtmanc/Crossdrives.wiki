@@ -3,8 +3,8 @@ The vision is to build up a drive platform abstracting user's drives.
 The expectation of this application is to allow a user to easily manage the files in drives crossing drives. A user's file can be split to several parts and stored in various drives. 
 ## TO-DO list:
 ### Features planned to achieved
-1. Construction
-1. > Account manager using database: done
+#### Construction
+1. Account manager using database: done
 1. Sign-in Microsoft one drive: done
 1. Core function: cross drives file system (CDFS): Ongoing
 1. Open file content for various file types. i.e. photo, music, video etc..
