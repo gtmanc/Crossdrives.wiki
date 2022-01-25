@@ -8,13 +8,14 @@ https://refactoring.guru/design-patterns/singleton/java/example#example-2
 ## Google play service
 * [Google sign-in](https://developers.google.com/identity/sign-in/android/sign-in)
 * [Task API](https://developers.google.com/android/guides/tasks)
+
 ## Google API client library
 https://developers.google.com/api-client-library/java
 
 ## Google drive
 * [Google Drive API document including quick start](https://developers.google.com/drive/api/v3/search-files)
 * sample code in github: https://github.com/gsuitedevs/android-samples/tree/master/drive/deprecation
-
+* [Resumable upload] (https://stackify.dev/144331-java-google-drive-api-v3-multipart-resumable-upload)
 ## Hash
 https://developers.google.com/android/guides/client-auth
 * Tips
