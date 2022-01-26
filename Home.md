@@ -9,9 +9,10 @@ The expectation of this application is to allow a user to easily manage the file
 > 1. Core function: cross drives file system (CDFS): Ongoing
 
 ### Features
-1. Open file content for various file types. i.e. photo, music, video etc..
+1. UI: Open file content for various file types. i.e. photo, music, video etc..
+1. UI: Upload file including resuming a in-progress upload, progress and so on. 
 1. First time use flow
-1. Unit test
+1. Unit test especially for CDFS. 
 1. Offline mode
 1. Share file. In this phase, we may need a powerful back-end server to manage account
 1. Back end server
