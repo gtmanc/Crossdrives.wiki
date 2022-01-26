@@ -28,7 +28,7 @@ https://developers.google.com/android/guides/client-auth
 * https://stackoverflow.com/questions/51819810/microsoft-graph-api-profile-picture-update-in-java
 * [Graph sdk](https://docs.microsoft.com/en-us/graph/sdks/create-client?tabs=Java). Hint: Use slide side menu to navigate to the other tutorials.
 * [Graph sdk get started](https://docs.microsoft.com/en-us/graph/tutorials/android). This link contains good code example for graph sdk 3.X. 
-* [Onedrive sdk source](https://github.com/OneDrive/onedrive-sdk-android) 
+* [Onedrive sdk open source](https://github.com/OneDrive/onedrive-sdk-android) 
 * [Onedrive sample2](https://docs.microsoft.com/en-us/onedrive/developer/sample-code?view=odsp-graph-online)
 ### advanced:
 * Graph REST API example code: https://github.com/microsoftgraph/android-java-snippets-rest-sample
