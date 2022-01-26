@@ -10,7 +10,7 @@ The expectation of this application is to allow a user to easily manage the file
 
 ### Features
 1. UI: Open file content for various file types. i.e. photo, music, video etc..
-1. UI: Upload file including resuming a in-progress upload, progress and so on. 
+1. UI: Upload file including resuming a in-progress upload, progress and so on. #27
 1. First time use flow
 1. Unit test especially for CDFS. 
 1. Offline mode
