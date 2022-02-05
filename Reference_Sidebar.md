@@ -1,10 +1,10 @@
-# Helpful reference
+# Useful reference
 ## Style button
 https://www.codebrainer.com/blog/13-designs-for-buttons-every-android-beginner-should-know
 
 ## Design pattern
 * https://refactoring.guru/design-patterns/singleton/java/example#example-2
-* [CompletableFuture] https://www.baeldung.com/java-completablefuture
+* [CompletableFuture](https://www.baeldung.com/java-completablefuture)
 
 ## Google play service
 * [Google sign-in](https://developers.google.com/identity/sign-in/android/sign-in)
