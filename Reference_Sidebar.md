@@ -33,6 +33,5 @@ https://developers.google.com/android/guides/client-auth
 * [Onedrive sample2](https://docs.microsoft.com/en-us/onedrive/developer/sample-code?view=odsp-graph-online)
 ### advanced:
 * Graph REST API example code: https://github.com/microsoftgraph/android-java-snippets-rest-sample
-
-##　Gaon/Json
+## Gaon/Json:
 * [Guide Gson Lib](https://guides.codepath.com/android/leveraging-the-gson-library)
