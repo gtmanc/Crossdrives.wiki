@@ -3,7 +3,6 @@
 https://www.codebrainer.com/blog/13-designs-for-buttons-every-android-beginner-should-know
 
 ## Design pattern
-* https://refactoring.guru/design-patterns/singleton/java/example#example-2
 * [Guide CompletableFuture](https://www.baeldung.com/java-completablefuture)
 * [Tutorial design pattern](https://www.tutorialspoint.com/design_pattern/mvc_pattern.htm)
 
