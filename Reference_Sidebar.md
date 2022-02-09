@@ -35,3 +35,4 @@ https://developers.google.com/android/guides/client-auth
 * Graph REST API example code: https://github.com/microsoftgraph/android-java-snippets-rest-sample
 ## Gaon/Json:
 * [Guide Gson Lib](https://guides.codepath.com/android/leveraging-the-gson-library)
+*[Create, Write, Edit JSON file](https://stackoverflow.com/questions/62474129/create-write-edit-json-file-in-android-studio)
