@@ -38,7 +38,7 @@ https://developers.google.com/android/guides/client-auth
 * [Create, Write, Edit JSON file](https://stackoverflow.com/questions/62474129/create-write-edit-json-file-in-android-studio)
 ## Stream:
 * [Java 8 Stream Tutorial](https://winterbe.com/posts/2014/07/31/java8-stream-tutorial-examples/)
-* [Java T point] (https://www.javatpoint.com/java-8-stream)
-* [Baeldung] (https://www.baeldung.com/java-8-streams)
+* [Java T point](https://www.javatpoint.com/java-8-stream)
+* [Baeldung](https://www.baeldung.com/java-8-streams)
 ## Sql:
 * [SQLite Tutorial](https://www.sqlitetutorial.net/)
