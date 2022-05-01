@@ -4,7 +4,7 @@ https://www.codebrainer.com/blog/13-designs-for-buttons-every-android-beginner-s
 
 ## Design pattern
 * [Guide CompletableFuture](https://www.baeldung.com/java-completablefuture)
-* [Tutorial design pattern](https://www.tutorialspoint.com/design_pattern/mvc_pattern.htm)
+* [Tutorial design pattern](https://refactoring.guru/design-patterns/java)
 
 ## Google play service
 * [Google sign-in](https://developers.google.com/identity/sign-in/android/sign-in)
