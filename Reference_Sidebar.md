@@ -42,3 +42,5 @@ Read this first: https://developers.google.com/android/guides/client-auth
 * [Baeldung](https://www.baeldung.com/java-8-streams)
 ## Sql:
 * [SQLite Tutorial](https://www.sqlitetutorial.net/)
+## Android studio
+* [Hot key](https://stackoverflow.com/questions/7441541/keyboard-shortcut-for-jump-to-previous-view-location-navigate-back-forward-in)
