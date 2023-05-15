@@ -17,10 +17,13 @@ https://developers.google.com/api-client-library/java
 * [Google Drive API document including quick start](https://developers.google.com/drive/api/v3/search-files)
 * sample code in github: https://github.com/gsuitedevs/android-samples/tree/master/drive/deprecation
 * [Resumable upload](https://stackify.dev/144331-java-google-drive-api-v3-multipart-resumable-upload): a very good article for explanation of G api regarding upload,
-## Create OAuth client ID
+## API registration
+### Google API
+#### Create OAuth client ID
 Read this first: https://developers.google.com/android/guides/client-auth
 * Tips
 1. the keytool execution can be found in the installation path. e.g. C:\Program Files\Java\jdk-11.0.12\bin. You have to switch to that folder and open a text windows to perform generation of key. Note file debug.keystore in user/.android is generated after build operation in android studio is executed at least once.
+### Microsoft API
 1. Microsoft Azure app registration requires Base64 encoded SHA1 footprint. However, the java keytool doesn't generate it. You can use the conversion web site to convert your SHA1 footprint provided with java keytool to Base64 encoded format. e.g. https://base64.guru/converter/encode/hex
 ## Onedrive
 ### Basic
