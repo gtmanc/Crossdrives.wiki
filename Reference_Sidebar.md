@@ -25,7 +25,8 @@ Read this first: https://developers.google.com/android/guides/client-auth
 1. the keytool execution can be found in the installation path. e.g. C:\Program Files\Java\jdk-11.0.12\bin. You have to switch to that folder and open a text windows to perform generation of key. Note file debug.keystore in user/.android is generated after build operation in android studio is executed at least once.
 ### Microsoft API
 1. Microsoft Azure app registration requires Base64 encoded SHA1 footprint. However, the java keytool doesn't generate it. You can use the conversion web site to convert your SHA1 footprint provided with java keytool to Base64 encoded format. e.g. https://base64.guru/converter/encode/hex
-2. In the platform configuration section, open "quick start" for helpful instructions especially for the json file which is needed for configuring device.
+2. In the platform configuration section, open "quick start" for helpful instructions especially for the json file which is needed for configuring your device.
+3. Go to premission section, select Graph API. Check all files and user.ReadBasic.All permissions.
 ## Onedrive
 ### Basic
 * https://docs.microsoft.com/en-us/azure/active-directory/develop/tutorial-v2-android
