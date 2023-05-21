@@ -26,7 +26,7 @@ Read this first: https://developers.google.com/android/guides/client-auth
 ### Microsoft API
 1. Microsoft Azure app registration requires Base64 encoded SHA1 footprint. However, the java keytool doesn't generate it. You can use the conversion web site to convert your SHA1 footprint provided with java keytool to Base64 encoded format. e.g. https://base64.guru/converter/encode/hex
 2. In the platform configuration section, open "quick start" for helpful instructions especially for the json file which is needed for configuring your device.
-3. Go to premission section, select Graph API. Check Files.ReadWrite.All, Contact.Read and TBD permissions. Check Files.ReadWrite.AppFolder as well because we may need in the future.
+3. Go to premission section, select Graph API. Check Files.ReadWrite.All, Contact.Read and TBD permissions. Check Files.ReadWrite.AppFolder as well because we may need in the future. Remember to click the button "grant admin consent for default directory".
 ## Onedrive
 ### Basic
 * https://docs.microsoft.com/en-us/azure/active-directory/develop/tutorial-v2-android
