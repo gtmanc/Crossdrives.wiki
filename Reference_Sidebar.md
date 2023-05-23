@@ -17,16 +17,18 @@ https://developers.google.com/api-client-library/java
 * [Google Drive API document including quick start](https://developers.google.com/drive/api/v3/search-files)
 * sample code in github: https://github.com/gsuitedevs/android-samples/tree/master/drive/deprecation
 * [Resumable upload](https://stackify.dev/144331-java-google-drive-api-v3-multipart-resumable-upload): a very good article for explanation of G api regarding upload,
-## API registration
-### Google API
+## App registration
+### Google cloud console
 #### Create OAuth client ID
 Read this first: https://developers.google.com/android/guides/client-auth
 * Tips
 1. the keytool execution can be found in the installation path. e.g. C:\Program Files\Java\jdk-11.0.12\bin. You have to switch to that folder and open a text windows to perform generation of key. Note file debug.keystore in user/.android is generated after build operation in android studio is executed at least once.
-### Microsoft API
+### Microsoft Azure Portal
 1. Microsoft Azure app registration requires Base64 encoded SHA1 footprint. However, the java keytool doesn't generate it. You can use the conversion web site to convert your SHA1 footprint provided with java keytool to Base64 encoded format. e.g. https://base64.guru/converter/encode/hex
 2. In the platform configuration section, open "quick start" for helpful instructions especially for the json file which is needed for configuring your device.
-3. Go to premission section, select Graph API. Check Files.ReadWrite.All, Contact.Read and TBD permissions. Check Files.ReadWrite.AppFolder as well because we may need in the future. Remember to click the button "grant admin consent for default directory".
+3. In supportted account type, select Personal Microsoft Acccounts only. Azure portoal hide the optioanl by default. To enable it, go to Manifest editor,  change property "accessTokenAcceptedVersion" to 2 and "signInAudience" to PersonalMicrosoftAccount. See [Understanding the Azure Active Directory application manifest](https://learn.microsoft.com/en-us/azure/active-directory/develop/reference-app-manifest?WT.mc_id=Portal-Microsoft_AAD_RegisteredApps) for explanation of the manifest property.
+4. Go to premission section, select Graph API. Check Files.ReadWrite.All, Contact.Read and TBD permissions. Check Files.ReadWrite.AppFolder as well because we may need in the future. Remember to click the button "grant admin consent for default directory".
+ 
 ## Onedrive
 ### Basic
 * https://docs.microsoft.com/en-us/azure/active-directory/develop/tutorial-v2-android
